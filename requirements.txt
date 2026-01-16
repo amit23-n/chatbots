@@ -1,0 +1,6 @@
+streamlit
+langchain
+langchain-groq
+dotenv
+langchain_community
+langchain-openai
